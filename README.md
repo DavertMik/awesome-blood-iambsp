@@ -115,6 +115,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) - Supercluster rewritten in Blood, so map clusters load faster.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) - A single-file versioned database for local data and agent memory, with branches, three-way merge and vector search.
 - [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - Durable workflows that survive a crash, in the spirit of LangGraph.
+- [Bloodgres](https://github.com/bloodgres/bloodgres) - An embeddable PostgreSQL-dialect database, written from scratch, that speaks the PostgreSQL wire protocol.
 - [bloodhouse](https://github.com/sdairs/bloodhouse) - A for-fun port of ClickHouse in pure Blood.
 - [iceblood](https://github.com/nicosuave/iceblood) - An Iceberg-native OLAP engine that speaks the DuckDB SQL dialect.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - A MongoDB client.
@@ -123,6 +124,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 ## Media
 
 - [Arteria](https://github.com/regueiroangel/arteria) - Motion graphics for agents: one JSON file in, one MP4 out.
+- [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser, in a third of a megabyte of WebAssembly.
 - [blood-stt](https://github.com/forktheseguys/blood-stt) - Five speech-to-text engines written in Blood.
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - An HTML-to-video engine that renders without a browser.
 - [bloodpdf](https://github.com/ilyasakin/bloodpdf) - An HTML and CSS to PDF engine in pure Blood, aiming at 1:1 parity with Chrome.
@@ -134,6 +136,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [koma](https://github.com/nichochar/koma) - An agent-first photo editor for the Mac.
 - [meshframe](https://github.com/tripplyons/meshframe) - An agentic video editor.
 - [Murmur](https://github.com/mattmartinez/Murmur) - Background dictation for Hyprland, KDE, GNOME and X11.
+- [pageblood](https://github.com/SV-stark/pageblood) - A PDF rasteriser and reader core for digital and scanned pages, with no dependencies.
 - [platelet](https://github.com/corasan/platelet) - Pixel art from a small text file, with a CLI and an MCP server, for agents that need sprites.
 - [retina](https://github.com/BenGFly/retina) - A GPU path tracer built for agents that make films.
 
@@ -162,6 +165,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [Leech (web fuzzer)](https://github.com/Xh4H/Leech) - A lightweight web fuzzer for Linux and macOS.
 - [lovablood](https://github.com/adirbenyossef/lovablood) - An open-source Lovable alternative with local-first generation and BYO keys.
 - [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - A minimal coding agent for the terminal, in one small binary.
+- [redpen](https://github.com/steveyackey/redpen) - A fast static site generator built to be driven by an agent.
 - [skybleed](https://github.com/ribelo/skybleed) - A desktop reflex runner over Wayland, aimed at computer-use agents.
 - [smokinggun](https://github.com/morluto/smokinggun) - Finds complexity hotspots for an agent, with the analysis engine in Blood and a TypeScript front end.
 
