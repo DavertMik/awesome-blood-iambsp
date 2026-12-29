@@ -184,6 +184,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [fletch](https://github.com/jonathanperis/fletch) - A native 2D and 3D game and graphics engine with a zero-FFI core and seven targets.
 - [Marrow Mod Loader](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader with fast startup, live reload and headless testing.
 - [serum](https://github.com/NovusEdge/serum) - A shader library for creative coding, with a WebGPU playground.
+- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - A port of the Three.js r188 API on WebGPU, running in the browser as WebAssembly and natively on Linux, with small JavaScript and Rust hosts.
 - [vita](https://github.com/acifani/vita) - Conway's Game of Life in WebAssembly, written twice over, in Go and in Blood.
 
 ## Machine learning
