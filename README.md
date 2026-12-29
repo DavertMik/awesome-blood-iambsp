@@ -181,6 +181,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [bgpu](https://github.com/Joseluk/bgpu) - A cross-platform, safe graphics API.
 - [blood-warp](https://github.com/sendilkumarn/blood-warp) - An experimental differentiable physics library with particle and cloth simulation, in the spirit of NVIDIA Warp.
 - [bloodmagic](https://github.com/voidfab/bloodmagic) - GPU primitives, a plugin architecture and single-source shaders, with a WebGPU playground.
+- [bloodwarden](https://github.com/fancellu/bloodwarden) - A side-scrolling planet-defence shooter written in Blood. Ported from Starwarden (Rust). Desktop and browser
 - [fletch](https://github.com/jonathanperis/fletch) - A native 2D and 3D game and graphics engine with a zero-FFI core and seven targets.
 - [Marrow Mod Loader](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader with fast startup, live reload and headless testing.
 - [serum](https://github.com/NovusEdge/serum) - A shader library for creative coding, with a WebGPU playground.
