@@ -1,6 +1,6 @@
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Projects built with Blood, the systems language from Anomaly. Every entry was checked against its own repository, and each one says what it is rather than what it hopes to become.
+> Projects built with Blood, the systems language from Anomaly. Every entry was checked against its own repository: its file tree read, its Blood source counted, its build instructions read, and its link fetched.
 
 Blood is a language for building anything fast: typed effects, memory safety with no garbage collector, built-in verification, and a native UI library. It is early pre-alpha, and people have built an unusual amount with it in a short time.
 
@@ -29,6 +29,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 ## What belongs here
 
 - The project exists in public and its link resolves.
+- It contains Blood source. A repository with no `.blood` file in it is not a Blood project, however it describes itself, and GitHub's language label proves nothing either way.
 - It is built with Blood: the program itself in Blood, or a Blood engine under a thin harness in another language. When the Blood part is small, the description says so.
 - One line per entry, saying what the project does. No marketing, no badges, no stars in the description.
 - Entries are alphabetical inside a section, and a project appears once.
@@ -74,8 +75,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [serumui](https://github.com/rishabhx29/serumui) - A copy-paste component library and registry.
 - [vein](https://github.com/atresnjo/vein) - Real UIKit and AppKit views from Blood code, in the spirit of React Native.
 - [venule](https://github.com/samar-58/venule) - One Blood codebase for iPhone and Android.
-- [vessel](https://github.com/handotdev/vessel) - A React framework whose native server is written in Blood, with the framework layer in JavaScript.
-- [vorma](https://github.com/samueljcook/vorma) - A full-stack framework for web, desktop and mobile apps.
+- [vessel](https://github.com/handotdev/vessel) - A React framework whose native server is written in Blood; the framework itself, and most of the repository, is JavaScript.
 - [youngblood](https://github.com/withyoungblood/youngblood) - The backend, the native apps, the API and an MCP agent framework in one.
 
 ## Desktop apps
@@ -91,8 +91,10 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - A neofetch-style system information tool for Windows, Linux and macOS.
 - [bloodify](https://github.com/awesamarth/bloodify) - Spotify rebuilt from scratch as a 7 MB native player for the Mac. Unofficial.
 - [BloodQL](https://github.com/UrosNikolic/bloodql) - A database GUI for PostgreSQL, MySQL, SQLite and ClickHouse.
+- [Bloodsidian](https://github.com/sakib3201/bloodsidian) - Opens an Obsidian vault as plain Markdown in a native window, with no conversion and no database.
+- [Bloodstone](https://github.com/TPAteeq/bloodstone) - The same Obsidian vault app for the Mac: a small native port of Bloodsidian.
 - [bloodstream](https://github.com/erik-kroon/bloodstream) - A native Mac player that starts a film while it is still arriving.
-- [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server.
+- [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server, in Blood and Objective-C.
 - [clottr](https://github.com/maria-rcks/clottr) - A small, fast screenshot tool for the Mac, with annotation and OCR.
 - [coagula](https://github.com/Siyfion/coagula) - An API workbench in one native binary: curl-style CLI, GUI, TUI, load and diff testing, and an MCP server.
 - [devour](https://github.com/fahmiirsyadk/devour) - Logs, traces, metrics and uptime checks in one small program.
@@ -147,12 +149,11 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Sends files between two computers with a short code, end-to-end encrypted, with no accounts.
 - [bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - An agent skill that reconfigures a coding agent to reach for Blood by default.
 - [bloodborne](https://github.com/sxnzs/bloodborne) - A fork of the Pi coding agent, rewritten in Blood.
-- [BloodTrace](https://github.com/klownDEV/BloodTrace-Preview) - A local flight recorder for coding agents, with a runner that measures what each one did.
-- [bloodwright](https://github.com/raihankhan-rk/bloodwright) - A drop-in Playwright alternative built on Blood that drives Blood Browser or any CDP browser.
+- [bloodwright](https://github.com/raihankhan-rk/bloodwright) - A Playwright alternative with a native driver written in Blood, and JavaScript, TypeScript and Python adapters.
 - [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Native Linux VMs and workspaces on Apple silicon, so each coding agent gets its own machine.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - An agent-first Discord bot library.
 - [dora](https://github.com/butttons/dora) - A codebase navigation CLI built for agents, as an alternative to grep, find and glob.
-- [drove](https://github.com/cleanunicorn/drove) - A local model runner and terminal agent harness behind one OpenAI-compatible endpoint.
+- [drove](https://github.com/cleanunicorn/drove) - A local model runner and agent harness in Python and Go, with a GGUF reader written in Blood.
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) - Firecrawl Local rebuilt in Blood, with scrape, crawl, map and serve.
 - [flex](https://github.com/AZGDO/flex) - A static x86-64 and PE decompiler with a native GUI, built as a drop-in replacement for IDA Pro.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) - Numbers, byte sizes, durations and times as readable text.
@@ -161,7 +162,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [lovablood](https://github.com/adirbenyossef/lovablood) - An open-source Lovable alternative with local-first generation and BYO keys.
 - [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - A minimal coding agent for the terminal, in one small binary.
 - [skybleed](https://github.com/ribelo/skybleed) - A desktop reflex runner over Wayland, aimed at computer-use agents.
-- [smokinggun](https://github.com/morluto/smokinggun) - Finds complexity hotspots and gives an agent the evidence for an optimisation.
+- [smokinggun](https://github.com/morluto/smokinggun) - Finds complexity hotspots for an agent, with the analysis engine in Blood and a TypeScript front end.
 
 ## Testing, security and verification
 
