@@ -1,18 +1,20 @@
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Projects built with Blood, the systems language from Anomaly. Every entry was checked against its own repository: its file tree read, its Blood source counted, its build instructions read, and its link fetched.
+> Projects built with Blood, the systems language from Anomaly, and tools built for it. Every entry was checked against its own repository: its file tree read, its Blood source counted where it has any, its build instructions read, and its link fetched.
 
 Blood is a language for building anything fast: typed effects, memory safety with no garbage collector, built-in verification, and a native UI library. It is early pre-alpha, and people have built an unusual amount with it in a short time.
 
-Two claims are kept apart on purpose here, because they are not the same thing:
+Three claims are kept apart on purpose here, because they are not the same thing:
 
 - **Written in Blood** means the program itself is Blood code.
-- **A port, rewrite or wrapper** says so in its description. Plenty of projects are a Blood engine with a thin harness in another language, and a few are an interface to Blood tooling rather than Blood code.
+- **Built for Blood** means a tool that works on Blood code without being written in it. Those are listed in [Tooling built for Blood](#tooling-built-for-blood), and say what they are written in.
+- **A port, rewrite or wrapper** says so in its description. Plenty of projects are a Blood engine with a thin harness in another language.
 
 ## Contents
 
 - [What belongs here](#what-belongs-here)
 - [The language and toolchain](#the-language-and-toolchain)
+- [Tooling built for Blood](#tooling-built-for-blood)
 - [Browsers and rendering](#browsers-and-rendering)
 - [UI and app frameworks](#ui-and-app-frameworks)
 - [Desktop apps](#desktop-apps)
@@ -29,8 +31,10 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 ## What belongs here
 
 - The project exists in public and its link resolves.
-- It contains Blood source. A repository with no `.blood` file in it is not a Blood project, however it describes itself, and GitHub's language label proves nothing either way.
-- It is built with Blood: the program itself in Blood, or a Blood engine under a thin harness in another language. When the Blood part is small, the description says so.
+- It is one of two kinds of thing, and the entry says which:
+  - **Written in Blood**: the program itself is Blood code. Its repository contains `.blood` source, and a repository with no `.blood` file in it is not a Blood program, however it describes itself. GitHub's language label proves nothing either way. These fill the sections from [Browsers and rendering](#browsers-and-rendering) down.
+  - **Built for Blood**: a tool that works on Blood code without being written in it, such as a planner, verifier, generator, editor or agent. These go in [Tooling built for Blood](#tooling-built-for-blood), and the entry says what the tool is written in. None of them is described as a Blood program.
+- A program may be a Blood engine under a thin harness in another language. That still counts as written in Blood, and the description says so when the Blood part is small.
 - One line per entry, saying what the project does. No marketing, no badges, no stars in the description.
 - Entries are alphabetical inside a section, and a project appears once.
 - A project that is archived, deleted, or has not been touched in a year comes off the list. If it is still worth reading, it is kept and marked archived.
@@ -48,6 +52,12 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [paint2blood](https://github.com/haalp/paint2blood) - Ports Python, Go, TypeScript and Rust to Blood, checking every function against the original.
 - [thorn](https://github.com/anomalyco/thorn) - The package manager and build system, with recipes written in JavaScript.
 - [tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for Blood, generated from the official parser.
+
+## Tooling built for Blood
+
+Tools that work on Blood code without being written in it. Each entry says what the tool is written in; none of these is a Blood program.
+
+- [blood-builder](https://github.com/sumeetingenuity/blood-builder) - Plans a Blood app on a visual canvas, checks its types, effects and state machines before generating Blood 0.0.26 source, and offers the same operations to agents over MCP; written in Node.js with no dependencies.
 
 ## Browsers and rendering
 
@@ -149,7 +159,6 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [b3code](https://github.com/maria-rcks/b3code) - T3 Code rewritten in Blood.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - A Blood fork of ziggity, for reviewing Git and pull requests in a terminal.
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - An unofficial AWS SDK, generated from AWS's own Smithy models.
-- [blood-builder](https://github.com/sumeetingenuity/blood-builder) - A visual AST planner, static effect verifier, code generator and MCP server for Blood v0.0.26, written in Node.js with zero dependencies.
 - [blood-code](https://github.com/decocereus/blood-code) - A custom frontend for T3 Code, compiled to WebAssembly.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - An MCP server, CLI and library that let agents drive Mac apps in the background.
 - [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - An MCP server written in Blood.
@@ -221,7 +230,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 
 A large list rots from the inside: links die, projects are abandoned, and nobody notices until a reader does.
 
-Every link is re-checked on a schedule by the workflow in `.github/workflows/check-links.yml`, which opens an issue naming whatever fails to answer.
+Every link is re-checked on a schedule, and on any pull request that touches the list or the checker, by the workflow in `.github/workflows/check-links.yml`. A scheduled run opens an issue naming whatever fails to answer.
 
 A repository that is deleted, archived or silent for a year comes off the list, or is marked archived when it is still worth reading.
 
