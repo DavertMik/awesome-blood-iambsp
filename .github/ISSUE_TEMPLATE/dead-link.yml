@@ -1,0 +1,43 @@
+name: A link has died
+description: Report an entry whose link no longer works.
+title: "Dead link: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. The list is checked every week, but a person noticing first is
+        always faster. You do not have to fix anything to report this.
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry
+      description: The project's name, as the list spells it.
+      placeholder: bloodfetch
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: The link
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What happens when you open it
+      options:
+        - 404, or "not found"
+        - The domain does not resolve
+        - It redirects to a sign-in page
+        - The repository is archived
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: A moved repository, a new home for the project, or what you saw instead.
+    validations:
+      required: false

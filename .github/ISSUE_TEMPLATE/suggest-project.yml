@@ -1,0 +1,45 @@
+name: Suggest a project
+description: Suggest something for the list without opening a pull request.
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A suggestion is welcome even if you would rather not write the entry
+        yourself. If you do want to send it as a pull request, the template
+        there asks for the same things.
+  - type: input
+    id: link
+    attributes:
+      label: The project's link
+      description: A repository is ideal. A project page is fine if the code is linked from it.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Which kind is it
+      options:
+        - Written in Blood (the program itself is Blood code)
+        - Built for Blood (a tool that works on Blood code without being written in it)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: What it does, in one sentence
+      description: Plain words. What it does, not how good it is.
+      placeholder: A neofetch-style system information tool for Windows, Linux and macOS.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send this
+      options:
+        - label: The link resolves and the project is public.
+          required: true
+        - label: The project is not archived and has been touched in the last year.
+          required: true
