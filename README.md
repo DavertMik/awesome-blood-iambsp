@@ -141,6 +141,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [pageblood](https://github.com/SV-stark/pageblood) - A PDF rasteriser and reader core for digital and scanned pages, with no dependencies.
 - [platelet](https://github.com/corasan/platelet) - Pixel art from a small text file, with a CLI and an MCP server, for agents that need sprites.
 - [retina](https://github.com/BenGFly/retina) - A GPU path tracer built for agents that make films.
+- [smear](https://github.com/alecharmon/smear) - Audio and video tools in Blood behind an FFmpeg-compatible command line for macOS and Linux: trimming, container changes, audio extraction, thumbnails and encoding, with anything it cannot handle handed back to the FFmpeg you already have.
 
 ## Developer tools and agents
 
