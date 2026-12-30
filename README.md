@@ -96,6 +96,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bld](https://github.com/suwupnil/bld) - A minimal macOS archiver with a Metal treemap, benchmarked at 3.3× faster than Keka.
 - [blood-messages](https://github.com/peterpme/blood-messages) - The iMessage app rebuilt in Blood.
 - [Blood Office](https://github.com/saboorsarem/Blood-Office) - Writer, Calc and Slides on a GPU-accelerated UI, reading and writing DOCX, XLSX, PPTX and PDF.
+- [Blood Trail](https://github.com/YAN-XBT/bloodtrail) - A CCleaner alternative for Windows and Mac that also shows what each app is doing: memory and CPU, the servers it contacts, mic and camera use, junk and startup items. It finds junk but does not delete it yet.
 - [Bloodcast](https://github.com/alexeira/bloodcast) - A screen recorder for macOS and Windows that moves the camera for you.
 - [Bloodcast Launcher](https://github.com/ChloeVPin/Bloodcast) - A small macOS launcher with native Liquid Glass.
 - [blooddesk](https://github.com/Dafenxz0/blooddesk) - A remote desktop in the AnyDesk and RustDesk mould: a 1.2 MB binary with one server for both roles.
@@ -106,7 +107,6 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Bloodsidian](https://github.com/sakib3201/bloodsidian) - Opens an Obsidian vault as plain Markdown in a native window, with no conversion and no database.
 - [Bloodstone](https://github.com/TPAteeq/bloodstone) - The same Obsidian vault app for the Mac: a small native port of Bloodsidian.
 - [bloodstream](https://github.com/erik-kroon/bloodstream) - A native Mac player that starts a film while it is still arriving.
-- [Blood Trail](https://github.com/YAN-XBT/bloodtrail) - A CCleaner alternative for Windows and Mac that also shows what each app is doing: memory and CPU, the servers it contacts, mic and camera use, junk and startup items. It finds junk but does not delete it yet.
 - [Bloodym](https://github.com/gusquadri/bloodym) - An unofficial YouTube Music client for Mac and Linux, with no Electron or web views: a 4.8 MB download, synced lyrics, a terminal player, and its own audio engine under 2,000 lines of C.
 - [clot](https://github.com/isthisben/clot) - A 350 KB native macOS screen recorder with an MCP server, in Blood and Objective-C.
 - [clottr](https://github.com/maria-rcks/clottr) - A small, fast screenshot tool for the Mac, with annotation and OCR.
@@ -196,7 +196,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Blood Tank](https://github.com/CyrisXD/blood-tank) - A PS5 demo where blood pours over the word BLOOD and sloshes when you tilt the controller, with the physics, graphics and sound in Blood on the console's CPU.
 - [blood-warp](https://github.com/sendilkumarn/blood-warp) - An experimental differentiable physics library with particle and cloth simulation, in the spirit of NVIDIA Warp.
 - [bloodmagic](https://github.com/voidfab/bloodmagic) - GPU primitives, a plugin architecture and single-source shaders, with a WebGPU playground.
-- [bloodwarden](https://github.com/fancellu/bloodwarden) - A side-scrolling planet-defence shooter written in Blood. Ported from Starwarden (Rust). Desktop and browser
+- [bloodwarden](https://github.com/fancellu/bloodwarden) - A side-scrolling planet-defence shooter written in Blood. Ported from Starwarden (Rust). Desktop and browser.
 - [fletch](https://github.com/jonathanperis/fletch) - A native 2D and 3D game and graphics engine with a zero-FFI core and seven targets.
 - [Marrow Mod Loader](https://github.com/MarrowMC/marrow) - A standalone Minecraft mod loader with fast startup, live reload and headless testing.
 - [serum](https://github.com/NovusEdge/serum) - A shader library for creative coding, with a WebGPU playground.
@@ -231,7 +231,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 
 A large list rots from the inside: links die, projects are abandoned, and nobody notices until a reader does.
 
-Every link is re-checked on a schedule, and on any pull request that touches the list or the checker, by the workflow in `.github/workflows/check-links.yml`. A scheduled run opens an issue naming whatever fails to answer.
+Every entry is checked on a schedule, and on any pull request that touches the list or the scripts, by the workflow in `.github/workflows/check-links.yml`: the shape of the entry, the repository behind it, whether it still has Blood source where it claims to, and whether the link answers. A scheduled run opens an issue naming whatever fails.
 
 A repository that is deleted, archived or silent for a year comes off the list, or is marked archived when it is still worth reading.
 
