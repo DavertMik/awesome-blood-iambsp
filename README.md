@@ -27,6 +27,7 @@ Three claims are kept apart on purpose here, because they are not the same thing
 - [Systems, hardware and embedded](#systems-hardware-and-embedded)
 - [Learning](#learning)
 - [How this list stays current](#how-this-list-stays-current)
+- [Contributors](#contributors)
 
 ## What belongs here
 
@@ -235,6 +236,14 @@ Every link is re-checked on a schedule, and on any pull request that touches the
 A repository that is deleted, archived or silent for a year comes off the list, or is marked archived when it is still worth reading.
 
 The date of the last full check lives in the commit history rather than in this file, so it cannot go stale without the check that produced it.
+
+## Contributors
+
+People who have sent something in that made the list better:
+
+- [@jonit-dev](https://github.com/jonit-dev) - added ThreeBlood to Games and graphics.
+- [@fancellu](https://github.com/fancellu) - wrote the description for bloodwarden.
+- [@sumeetingenuity](https://github.com/sumeetingenuity) - added blood-builder, and made the case for tooling built for Blood that led to its own section.
 
 ## Contributing
 
