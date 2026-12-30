@@ -1,4 +1,4 @@
-name: Check links
+name: Checks
 
 on:
   schedule:
@@ -7,46 +7,130 @@ on:
   pull_request:
     paths:
       - 'README.md'
-      - 'scripts/check-links.mjs'
-      - '.github/workflows/check-links.yml'
+      - 'CONTRIBUTING.md'
+      - 'scripts/**'
+      - '.github/workflows/**'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/PULL_REQUEST_TEMPLATE.md'
 
 permissions:
   contents: read
   issues: write
 
+concurrency:
+  group: checks-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  links:
+  entries:
+    name: Entries and repositories
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check every link in README.md
-        run: node scripts/check-links.mjs
-      - name: Open an issue when something has died
-        # A pull request from a fork gets a read-only token, so the issue step is
-        # for the scheduled run only. On a pull request the failed check is the report.
+      - name: Check the list against the rules
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/validate-entries.mjs --network \
+            ${{ github.event_name == 'pull_request' && format('--base {0}', github.event.pull_request.base.sha) || '--all' }} \
+            2>&1 | tee entries-report.txt
+      - name: Open an issue when the list breaks a rule
+        # A pull request from a fork gets a read-only token, so this step is for
+        # the scheduled run. On a pull request the failed check is the report.
         if: failure() && github.event_name != 'pull_request'
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('node:fs')
-            const report = fs.existsSync('link-report.txt')
-              ? fs.readFileSync('link-report.txt', 'utf8')
-              : 'The link check failed. See the workflow log for the URLs that did not answer.'
-            const title = 'Dead links found'
+            const title = 'The list breaks its own rules'
+            const report = fs.existsSync('entries-report.txt')
+              ? fs.readFileSync('entries-report.txt', 'utf8')
+              : 'The entry check failed. See the workflow log.'
+            const body = [
+              report.trim(),
+              '',
+              `Checked ${context.sha.slice(0, 7)} by the ${context.eventName} run of this workflow.`,
+              'Each line names the README line and what to change. The rules are in CONTRIBUTING.md.'
+            ].join('\n')
             const open = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              state: 'open',
-              labels: 'link-check'
+              state: 'open'
             })
-            if (open.data.some(issue => issue.title === title)) return
-            await github.rest.issues.create({
+            const existing = open.data.find(issue => issue.title === title)
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body
+              })
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body
+              })
+            }
+
+  links:
+    name: Links
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check the links
+        run: |
+          node scripts/check-links.mjs \
+            ${{ github.event_name == 'pull_request' && format('--base {0}', github.event.pull_request.base.sha) || '--all' }}
+      - name: Open an issue when a link has died
+        # Same guard as above: writing needs a token that a fork pull request
+        # does not have.
+        if: failure() && github.event_name != 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs')
+            const title = 'Dead links found'
+            const report = fs.existsSync('link-report.txt')
+              ? fs.readFileSync('link-report.txt', 'utf8')
+              : 'The link check failed. See the workflow log for the links that did not answer.'
+            const body = [
+              report.trim(),
+              '',
+              `Checked ${context.sha.slice(0, 7)} by the ${context.eventName} run of this workflow.`,
+              'A 403, a 429 or a server error is the site talking to the checker and is not counted as dead.'
+            ].join('\n')
+            const open = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title,
-              body: report,
-              labels: ['link-check']
+              state: 'open'
             })
+            const existing = open.data.find(issue => issue.title === title)
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body
+              })
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body
+              })
+            }
