@@ -148,6 +148,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 - [b3code](https://github.com/maria-rcks/b3code) - T3 Code rewritten in Blood.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - A Blood fork of ziggity, for reviewing Git and pull requests in a terminal.
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) - An unofficial AWS SDK, generated from AWS's own Smithy models.
+- [blood-builder](https://github.com/sumeetingenuity/blood-builder) - A visual AST planner, static effect verifier, code generator and MCP server for Blood v0.0.26, written in Node.js with zero dependencies.
 - [blood-code](https://github.com/decocereus/blood-code) - A custom frontend for T3 Code, compiled to WebAssembly.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - An MCP server, CLI and library that let agents drive Mac apps in the background.
 - [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - An MCP server written in Blood.
