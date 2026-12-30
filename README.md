@@ -29,7 +29,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 ## What belongs here
 
 - The project exists in public and its link resolves.
-- It contains Blood source. A repository with no \`.blood\` file in it is not a Blood project, however it describes itself, and GitHub's language label proves nothing either way.
+- It contains Blood source. A repository with no `.blood` file in it is not a Blood project, however it describes itself, and GitHub's language label proves nothing either way.
 - It is built with Blood: the program itself in Blood, or a Blood engine under a thin harness in another language. When the Blood part is small, the description says so.
 - One line per entry, saying what the project does. No marketing, no badges, no stars in the description.
 - Entries are alphabetical inside a section, and a project appears once.
@@ -219,7 +219,7 @@ Two claims are kept apart on purpose here, because they are not the same thing:
 
 A large list rots from the inside: links die, projects are abandoned, and nobody notices until a reader does.
 
-Every link is re-checked on a schedule by the workflow in \`.github/workflows/check-links.yml\`, which opens an issue naming whatever fails to answer.
+Every link is re-checked on a schedule by the workflow in `.github/workflows/check-links.yml`, which opens an issue naming whatever fails to answer.
 
 A repository that is deleted, archived or silent for a year comes off the list, or is marked archived when it is still worth reading.
 
